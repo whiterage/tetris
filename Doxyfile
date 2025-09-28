@@ -1,0 +1,71 @@
+# ===== Project =====
+
+PROJECT_NAME = "BrickGame Tetris"
+PROJECT_NUMBER = "v1.0"
+PROJECT_BRIEF = "Tetris: core library (backend/API) + ncurses CLI"
+OUTPUT_DIRECTORY = build/docs
+CREATE_SUBDIRS = YES
+
+# ===== Inputs: перечисляем файлы явно =====
+
+INPUT = \
+ brick_game/tetris/include/tetris_types.h \
+ brick_game/tetris/include/tetris_backend.h \
+ brick_game/tetris/include/api.h \
+ brick_game/tetris/include/scoreboard.h \
+ gui/cli/include/tetris_frontend.h \
+ gui/cli/include/input.h \
+ docs/mainpage.md \
+ docs/fsm_diagram.md \
+ docs/fsm_detailed_diagram.txt \
+ docs/fsm_mermaid.md \
+ docs/fsm_plantuml.puml
+
+RECURSIVE = NO
+FILE_PATTERNS =
+EXCLUDE = build
+EXCLUDE_PATTERNS = _/build/_
+
+# ===== Чтобы не сломаться на include-гардах =====
+
+ENABLE_PREPROCESSING = NO
+MACRO_EXPANSION = NO
+
+# ===== C-mode / извлечение =====
+
+OPTIMIZE_OUTPUT_FOR_C = YES
+INPUT_ENCODING = UTF-8
+EXTRACT_ALL = YES
+EXTRACT_PRIVATE = NO
+EXTRACT_STATIC = YES
+HIDE_UNDOC_MEMBERS = NO
+JAVADOC_AUTOBRIEF = YES
+FULL_PATH_NAMES = NO
+STRIP_FROM_PATH = .
+
+# ===== HTML =====
+
+GENERATE_HTML = YES
+HTML_OUTPUT = html
+GENERATE_TREEVIEW = YES
+SOURCE_BROWSER = YES
+SHOW_FILES = YES
+SHOW_USED_FILES = YES
+INLINE_SOURCES = NO
+REFERENCED_BY_RELATION = YES
+REFERENCES_RELATION = YES
+
+# ===== Logs =====
+
+QUIET = NO
+WARN_IF_UNDOCUMENTED = NO
+WARN_AS_ERROR = NO
+WARN_LOGFILE = build/docs/doxygen.warnings.log
+
+# ===== Main page =====
+
+USE_MDFILE_AS_MAINPAGE = docs/mainpage.md
+
+# ===== Graphs (off, чтобы не мешал dot) =====
+
+HAVE_DOT = NO
